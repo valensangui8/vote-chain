@@ -1,0 +1,89 @@
+/* organizerStyle.css - Futuristic Update with Violet Palette */
+.organizer-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  min-height: 100vh;
+  background: #3b2d69; /* Fondo oscuro con matiz morado */
+  color: #fff; /* Color de texto claro */
+}
+.results-section {
+  background: #6b5d9f;
+  border: 2px solid #9c09c9;
+  border-radius: 15px;
+  padding: 2rem;
+  transition: transform 0.3s, box-shadow 0.3s ease;
+  width: 800px;
+  margin-bottom: 20px;
+}
+
+/* Estilo actualizado para .voter-section en Organizer */
+.voter-section {
+  background: #6b5d9f;
+  border: 2px solid #9c09c9;
+  border-radius: 15px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 800px; /* Aumenta el ancho como en ContractDeploy */
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 2rem; /* Espaciado adicional entre secciones */
+}
+
+/* Estilos actualizados para el h2 */
+.voter-section h2, .results-section h2 {
+  font-family: 'Roboto Mono', monospace; /* Misma tipografía futurista */
+  font-size: 1.8rem; /* Tamaño más grande que el texto del textarea */
+  color: #e2e8f0; /* Color de texto claro */
+  margin-bottom: 1rem; /* Margen inferior para separar del textarea */
+  font-weight: bold; /* Texto en negrita para darle más relevancia */
+  text-align: center; /* Centramos el texto para que luzca más elegante */
+}
+
+/* Estilos actualizados para textarea */
+.voter-section textarea {
+  width: 100%;
+  padding: 1.5rem; /* Agrandamos el padding */
+  margin-bottom: 1.5rem; /* Margen inferior para separar del botón */
+  border: 1px solid #9c09c9;
+  border-radius: 10px;
+  background: #3b2d69; /* Fondo oscuro con matiz morado */
+  color: #fff;
+  font-family: 'Roboto Mono', monospace; /* Tipografía moderna y tecnológica */
+  font-size: 1.2rem; /* Tamaño de letra más grande */
+  line-height: 1.6; /* Aumentamos la altura de línea para más legibilidad */
+  transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Transiciones suaves */
+}
+
+.voter-section textarea:focus {
+  border-color: #9c09c9; /* Borde violeta brillante al enfocarse */
+  box-shadow: 0 0 10px #9c09c9; 
+  outline: none; /* Elimina el borde predeterminado de foco */
+}
+
+.voter-section button {
+  background: linear-gradient(135deg, #9D4EDD, #9D4EDD); /* Botón con gradiente neón violeta */
+  color: white;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 0 0px #9c09c9;
+}
+
+.voter-section button:hover {
+  background-color: #932afc; /* Color más claro al pasar el ratón */
+  transform: scale(1.05); /* Aumentar ligeramente el tamaño */
+  box-shadow: 0 0 15px #9c09c9, 0 0 30px #6b5d9f, 0 0 45px #9c09c9; /* Efecto de brillo en los bordes */
+}
+
+.organizer-page button {
+  background: linear-gradient(135deg, #9D4EDD, #9D4EDD); /* Botón futurista violeta */
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  transition: background-color 0.3s, box-shadow 0.3s ease;
+}

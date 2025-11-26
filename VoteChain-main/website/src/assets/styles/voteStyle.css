@@ -1,0 +1,110 @@
+/* voteStyle.css - Futuristic Update */
+.voting-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+  color: #fff;
+  min-height: 100vh;
+  background: #3b2d69;
+  position: relative;
+  align-items: center;
+}
+
+.back-button {
+  background: #9d4edd;
+  color: white;
+  padding: 0.5rem 1rem; /* Reducido el padding */
+  border: none;
+  border-radius: 8px; /* Redondeado un poco menos */
+  cursor: pointer;
+  font-size: 0.9rem; /* Tamaño de texto más pequeño */
+  transition: background-color 0.3s, box-shadow 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #932afc;
+  box-shadow: 0 0 10px #9a1fe7, 0 0 20px #691fd0; /* Glow más suave */
+}
+
+
+
+.candidates-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  width: 100%;
+}
+
+.candidate {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.5rem; /* Aumentado para más espacio interno */
+  background-color: #6b5d9f;
+  border-radius: 15px;
+  width: 300px; /* Aumentado el tamaño de las cartas */
+  height: 450px; /* Aumentado para un tamaño más grande */
+  border: 2px solid #9c09c9;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+  margin: 10px;
+}
+
+.candidate img {
+  width: 180px; /* Aumentado el tamaño de las imágenes */
+  height: 180px; /* Aumentado el tamaño de las imágenes */
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #9c09c9;
+  margin-bottom: 1.5rem; /* Más espacio entre la imagen y el texto */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.candidate h2 {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 2rem; /* Aumentado el tamaño de la fuente */
+  color: #e2e8f0;
+  margin-bottom: 1.5rem; /* Más espacio entre el título y el botón */
+}
+
+.candidate button {
+  background: linear-gradient(135deg, #9D4EDD, #9D4EDD);
+  color: white;
+  padding: 1.2rem 2.5rem; /* Aumentado el tamaño del botón */
+  font-size: 1.4rem; /* Aumentado el tamaño del texto del botón */
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.voting-page button {
+  background: linear-gradient(135deg, #9D4EDD, #9D4EDD);
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  transition: background-color 0.3s, box-shadow 0.3s ease;
+}
+
+.voting-page button:hover {
+  background-color: #932afc;
+  box-shadow: 0 0 15px #9a1fe7, 0 0 25px #691fd0;
+}
+
+img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.separator {
+  width: 50px;
+}

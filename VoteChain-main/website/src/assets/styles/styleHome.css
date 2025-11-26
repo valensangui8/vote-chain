@@ -1,0 +1,42 @@
+:root {
+  --blanco: #FFFFFF;
+  --morado-claro: #9370DB;
+  --morado-medio: #7B68EE;
+  --morado-oscuro: #4B0082;
+  --gris-claro: #A9A9A9;
+  --gris-medio: #696969;
+  --gris-foot: #060606;
+  --gris-oscuro: #1A1A1A; /* Ajusta este color a un gris muy oscuro o casi negro */
+  --morado-vivido: #9D4EDD; /*Ajusta este valor al tono exacto de morado vívido que desees */
+  --morado-negro: #301867; /* Asegúrate de que este color sea lo suficientemente oscuro y opaco */
+}
+
+.bg-blanco { background-color: var(--blanco); }
+.bg-morado-claro { background-color: var(--morado-claro); }
+.bg-morado-medio { background-color: var(--morado-medio); }
+.bg-morado-oscuro { background-color: var(--morado-oscuro); }
+.bg-morado-negro { 
+  background-color: var(--morado-negro);
+  opacity: 1; /* Aseguramos que sea completamente opaco */
+}
+.bg-morado-vivido { background-color: var(--morado-vivido); }
+.bg-gris-claro { background-color: var(--gris-claro); }
+.bg-gris-medio { background-color: var(--gris-medio); }
+.bg-gris-oscuro { background-color: var(--gris-oscuro); }
+.bg-gris {background-color: var(--gris-foot);}
+
+.text-blanco { color: var(--blanco); }
+.text-morado-claro { color: var(--morado-claro); }
+.text-morado-medio { color: var(--morado-medio); }
+.text-morado-oscuro { color: var(--morado-oscuro); }
+.text-gris-claro { color: var(--gris-claro); }
+.text-gris-medio { color: var(--gris-medio); }
+.text-gris-oscuro { color: var(--gris-oscuro); }
+.text-morado-vivido { color: var(--morado-vivido); }
+
+.border-morado-claro { border-color: var(--morado-claro); }
+.border-morado-medio { border-color: var(--morado-medio); }
+.border-morado-oscuro { border-color: var(--morado-oscuro); }
+.border-gris-claro { border-color: var(--gris-claro); }
+.border-gris-medio { border-color: var(--gris-medio); }
+.border-gris-oscuro { border-color: var(--gris-oscuro); }

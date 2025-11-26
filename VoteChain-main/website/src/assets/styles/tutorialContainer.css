@@ -1,0 +1,122 @@
+/* tutorialContainer.css */
+
+.tutorial-container {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #3a0a5d;
+    border-radius: 10px;
+    overflow: hidden;
+    min-height: 100vh;
+}
+   
+
+/* Sidebar Styles */
+.tutorial-sidebar {
+    width: 30%;
+    padding: 2rem;
+    background-color: #1e1e2f;
+    color: #e2e8f0;
+}
+
+.tutorial-sidebar h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.step-list {
+    list-style-type: decimal;
+    padding-left: 1.5rem;
+}
+
+.step-list li {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+/* Content Styles */
+.tutorial-content {
+    width: 70%;
+    padding: 2rem;
+    color: #e2e8f0;
+    line-height: 1.6;
+    background-color: #3a0a5d;
+}
+
+.tutorial-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.tutorial-subtitle {
+    font-size: 1.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.tutorial-content p, 
+.tutorial-content ul, 
+.tutorial-content li {
+    font-size: 1rem;
+    margin-bottom: 0.8rem;
+}
+
+.tutorial-content ul {
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.tutorial-content li {
+    margin-bottom: 0.5rem;
+}
+
+.close-tutorial-button {
+    margin-top: 2rem;
+    background: linear-gradient(135deg, #9D4EDD, #9D4EDD);
+    color: white;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.close-tutorial-button:hover {
+    background-color: #7a34c4;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+    .tutorial-container {
+        flex-direction: column;
+    }
+
+    .tutorial-sidebar {
+        width: 100%;
+    }
+
+    .tutorial-content {
+        width: 100%;
+    }
+}
+.tutorial-video {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+    margin-top: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer Styles */
+.tutorial-footer {
+    width: 100%;
+    padding: 1rem;
+    background-color: #2b1a3e; /* Color de fondo para diferenciar del contenido */
+    color: #e2e8f0;
+    text-align: center;
+    font-size: 0.9rem;
+    border-top: 1px solid #3a0a5d; /* Línea superior para diferenciar */
+}

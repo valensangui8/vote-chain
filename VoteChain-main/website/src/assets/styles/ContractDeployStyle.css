@@ -1,0 +1,119 @@
+/* ContractDeployStyle.css - Futuristic Crypto Style */
+
+/* ContractDeployStyle.css - Ajustado */
+.contract-deploy-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  min-height: calc(100vh - 60px); /* Asegurar que el contenido ocupe toda la pantalla menos el navbar */
+  background: linear-gradient(135deg, #3a0a5d, #3a0a5d);
+  color: #e2e8f0;
+}
+
+/* Aseguramos que el formulario no esté tapado */
+.deploy-section {
+  margin-top: 2rem; /* Espacio superior para despejar del Navbar */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #3b2d69;
+  padding: 2rem;
+  width: 100%;
+  max-width: 800px;
+  border-radius: 15px;
+  border: 1px solid #9c09c9;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Aseguramos que el footer no genere espacio adicional */
+footer {
+  margin-top: auto;
+  width: 100%;
+}
+
+/* Ajustes generales */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.deploy-title {
+  font-family: 'Space Grotesk', sans-serif; /* Modern crypto font */
+  font-size: 2.5rem; /* Título más grande */
+  margin-bottom: 1.5rem;
+  color: #e0e0e0; /* Light text */
+}
+
+.candidate-input {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+.candidate-input label {
+  font-size: 1.2rem;
+  color: #cbd5e0; /* Slightly muted text for labels */
+  margin-bottom: 0.5rem;
+}
+
+.candidate-input input[type="text"],
+.candidate-input input[type="file"] {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #9c09c9;
+  border-radius: 10px;
+  background: #300450;
+  color: #e2e8f0;
+  margin-bottom: 1rem;
+  font-family: 'Roboto Mono', monospace; /* Modern crypto font */
+  font-size: 1.2rem;
+  line-height: 1.6;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.candidate-input input:focus {
+  border-color: #9c09c9;
+  box-shadow: 0 0 10px #9c09c9; /* Neon focus */
+  outline: none;
+}
+
+.contract-deploy-page button {
+  background: linear-gradient(135deg, #9D4EDD, #9D4EDD); /* Neon gradient button */
+  color: white;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contract-deploy-page button:hover {
+  background-color: #7a34c4; /* Slightly darker hover state */
+}
+
+.contract-deploy-page button:disabled {
+  background-color: #718096; /* Disabled state color */
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.back-button {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 10px 20px;
+  background-color: #f1f1f1;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
